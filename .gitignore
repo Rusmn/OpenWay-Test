@@ -1,0 +1,26 @@
+# Maven
+target/
+
+# Test reports and screenshots
+test-output/
+surefire-reports/
+*.png
+
+# Local documentation
+local.md
+laporan.md
+
+# Local credential/config files
+src/test/resources/test.properties
+*.local.properties
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS and logs
+.DS_Store
+*.log
